@@ -19,7 +19,7 @@ Flags|-|Default flags that will be added when a claim is made.
 
 ## Commands
 
-All commands begin with /claim [cmd] followed by parameters.
+All commands begin with **/claim [cmd]** followed by parameters.
 
 Command|Parameters|Explanation
 --- | --- | ---
@@ -27,10 +27,10 @@ claim|-|Creates a Region.
 plugin|-|Shows plugin version and configuration.
 reload|-|Reloads plugin and configuration.
 set|expandvert [true/false]|Set if regions should be automatically expanded vertical.
-a|flag [flag] [value]|Set a flag [flag] to choose witch flag you want to set. If no value is given the flag will be removed.
-b|gap [number]|Set the number of Blogs that have to be between the new region and old regions. If gap equals 0 the gap will be ignored.
-c|pattern [value]|Set the pattern for naming regions. -player- will be replaced with the playername and -time- will be replaced with datepattern
-d|radius [number]|Set radius of Blogs around the player for default regions.
+| |flag [flag] [value]|Set a flag [flag] to choose witch flag you want to set. If no value is given the flag will be removed.
+| |gap [number]|Set the number of Blogs that have to be between the new region and old regions. If gap equals 0 the gap will be ignored.
+| |pattern [value]|Set the pattern for naming regions. -player- will be replaced with the playername and -time- will be replaced with datepattern
+| |radius [number]|Set radius of Blogs around the player for default regions.
 
 ## Permissions
 
