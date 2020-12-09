@@ -9,41 +9,41 @@ Once you have run your server with TigerClaim installed, you will find the confi
 You can set your config in game with the **/claim set** command.
 
 ### Settings
-Setting		Default			Description
-
-ExpandVert	true			Regions will be automatically expanded to full height
-Radius		39			Claims without [WorldEdit](https://worldedit.enginehub.org/en/latest/) selection will be a square with this radius around the player.
-Pattern		-player-__claim__-time-	Claims will be named with this pattern.
-Gap		10			Claims need a gap between each other.
-Flags		-			Default flags that will be added when a claim is made.
+Setting	| Default | Description
+ --- | --- | --- 
+ExpandVert|true|Regions will be automatically expanded to full height
+Radius|39|Claims without [WorldEdit](https://worldedit.enginehub.org/en/latest/) selection will be a square with this radius around the player.
+Pattern|-player-__claim__-time-|Claims will be named with this pattern.
+Gap|10|Claims need a gap between each other.
+Flags|-|Default flags that will be added when a claim is made.
 
 ## Commands
 
 All commands begin with /claim [cmd] followed by parameters.
 
-Command	Parameters			Explanation
-
-claim	-				Creates a Region.
-plugin	-				Shows plugin version and configuration.
-reload	-				Reloads plugin and configuration.
-set		expandvert [true/false]	Set if regions should be automatically expanded vertical.
-		flag [flag] [value]	Set a flag [flag] to choose witch flag you want to set. If no value is given the flag will be removed.
-		gap [number]		Set the number of Blogs that have to be between the new region and old regions. If gap equals 0 the gap will be ignored.
-		pattern [value]		Set the pattern for naming regions. -player- will be replaced with the playername and -time- will be replaced with datepattern
-		radius [number]		Set radius of Blogs around the player for default regions.
+Command|Parameters|Explanation
+--- | --- | ---
+claim|-|Creates a Region.
+plugin|-|Shows plugin version and configuration.
+reload|-|Reloads plugin and configuration.
+set|expandvert [true/false]|Set if regions should be automatically expanded vertical.
+a|flag [flag] [value]|Set a flag [flag] to choose witch flag you want to set. If no value is given the flag will be removed.
+b|gap [number]|Set the number of Blogs that have to be between the new region and old regions. If gap equals 0 the gap will be ignored.
+c|pattern [value]|Set the pattern for naming regions. -player- will be replaced with the playername and -time- will be replaced with datepattern
+d|radius [number]|Set radius of Blogs around the player for default regions.
 
 ## Permissions
 
 By default no one can use TigerClaim. In order to work properly for yourself, moderators and players you must provide the proper permissions.
-Players normaly will only need tclaim.claim and tclaim.limit.[number] to create their own region.
+Players normaly will only need **tclaim.claim** and **tclaim.limit.[number]** to create their own region.
 
-Permission				Explanation
-
-tclaim.admin				Be able to use all commands
-tclaim.set				Be able to use /claim set
-tclaim.claim				Be able to use /claim claim
-tclaim.nolimit				Be able to make limitless regions
-tbuttons.plugin				Be able to use /claim plugin
-tbuttons.reload				Be able to use /claim reload
-tbuttons.worldedit			Be able to use WorldEdit regions for /claim claim
-tclaim.limit.[world].[number]	
+Permission|Explanation
+ --- | ---
+tclaim.admin			|Be able to use all commands
+tclaim.set			|Be able to use _/claim set_
+tclaim.claim			|Be able to use _/claim claim_
+tclaim.nolimit			|Be able to make limitless regions
+tbuttons.plugin			|Be able to use _/claim plugin_
+tbuttons.reload			|Be able to use _/claim reload_
+tbuttons.worldedit		|Be able to use WorldEdit regions for _/claim claim_
+tclaim.limit.[world].[number]	|Amount of allowed claims per World
