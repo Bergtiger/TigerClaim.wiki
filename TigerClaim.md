@@ -28,14 +28,15 @@ plugin|-|Shows plugin version and configuration.
 reload|-|Reloads plugin and configuration.
 set|expandvert [true/false]|Set if regions should be automatically expanded vertical.
 | |flag [flag] [value]|Set a flag [flag] to choose witch flag you want to set. If no value is given the flag will be removed.
-| |gap [number]|Set the number of Blogs that have to be between the new region and old regions. If gap equals 0 the gap will be ignored.
-| |pattern [value]|Set the pattern for naming regions. -player- will be replaced with the playername and -time- will be replaced with datepattern
-| |radius [number]|Set radius of Blogs around the player for default regions.
+| |gap [number]|Set the number of Blocks that have to be between the new region and old regions. If gap equals 0 the gap will be ignored.
+| |time[value]|Set the time-pattern used in the pattern for naming regions.
+| |pattern [value]|Set the pattern for naming regions. -player- will be replaced with the player-name and -time- will be replaced with date-pattern
+| |radius [number]|Set radius of Blocks around the player for default regions.
 
 ## Permissions
 
 By default no one can use TigerClaim. In order to work properly for yourself, moderators and players you must provide the proper permissions.
-Players normaly will only need **tclaim.claim** and **tclaim.limit.[number]** to create their own region.
+Players normally will only need **tclaim.claim** and **tclaim.limit.[number]** to create their own region.
 
 Permission|Explanation
  --- | ---
