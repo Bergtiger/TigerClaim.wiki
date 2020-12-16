@@ -39,6 +39,14 @@ set|expandvert [true/false]|Set if regions should be automatically expanded vert
 | |pattern [value]|Set the pattern for naming regions. -player- will be replaced with the player-name and -time- will be replaced with date-pattern
 | |radius [number]|Set radius of Blocks around the player for default regions.
 
+### Examples
+
+####/claim claim
+If you have the WorldEdit permission, you can select a WorldEdit selection. Cuboid and Polygon selection is supported.
+If you do not have permission or have no WorldEdit selection your position is the centre and in the defined radius around you will be created a cuboid region.
+You have to confirm the command. After you confirmed with /yes, it will be checked if there are conflicts with exiting region names or overlapping regions.
+The counter pattern is only calculated correctly after confirmation.
+
 ## Permissions
 
 By default no one can use TigerClaim. In order to work properly for yourself, moderators and players you must provide the proper permissions.
