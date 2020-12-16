@@ -41,7 +41,7 @@ set|expandvert [true/false]|Set if regions should be automatically expanded vert
 
 ### Examples
 
-####/claim claim
+#### /claim claim
 If you have the WorldEdit permission, you can select a WorldEdit selection. Cuboid and Polygon selection is supported.
 If you do not have permission or have no WorldEdit selection your position is the centre and in the defined radius around you will be created a cuboid region.
 You have to confirm the command. After you confirmed with /yes, it will be checked if there are conflicts with exiting region names or overlapping regions.
