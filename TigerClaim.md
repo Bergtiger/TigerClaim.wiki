@@ -11,11 +11,17 @@ You can set your config in game with the **/claim set** command.
 ### Settings
 Setting	| Default | Description
  --- | --- | --- 
+Time.Pattern|dd-MM-yyyy|Time pattern for claim name pattern
 ExpandVert|true|Regions will be automatically expanded to full height
+Overlapping|false|Claims can overlap existing Regions. When false this will be prevented
 Radius|39|Claims without [WorldEdit](https://worldedit.enginehub.org/en/latest/) selection will be a square with this radius around the player.
 Pattern|-player-__claim__-time-|Claims will be named with this pattern.
 Gap|10|Claims need a gap between each other.
 Flags|-|Default flags that will be added when a claim is made.
+
+### Constant
+Constants are placeholders in the language and configuration file.
+If you change constants you have to manually change their occurrence in these files.
 
 ## Commands
 
