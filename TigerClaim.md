@@ -1,4 +1,4 @@
-**TigerClaim** is a add-on for [WorldGuard](https://worldguard.enginehub.org/en/latest/).
+**TigerClaim** is an add-on for [WorldGuard](https://worldguard.enginehub.org/en/latest/).
 It is a simple solution to create Regions for Player.
 It allows Player to create their own Region with predefined Flags like greeting, farewell, ice-melt and so on.
 TigerClaim supports all Worldguard flags, also all Worldguard flag add-ons.
@@ -17,6 +17,8 @@ Overlapping|false|Claims can overlap existing Regions. When false this will be p
 Radius|39|Claims without [WorldEdit](https://worldedit.enginehub.org/en/latest/) selection will be a square with this radius around the player.
 Pattern|`-player-_-counter-_-time-`|Claims will be named with this pattern.
 Gap|10|Claims need a gap between each other.
+Height Min|-64|Claims min height by expand vert.
+Height Max|320|Claims max height by expand vert.
 Flags|-|Default flags that will be added when a claim is made.
 
 ### Constant
@@ -38,6 +40,8 @@ set|expandvert [true/false]|Set if regions should be automatically expanded vert
 | |time[value]|Set the time-pattern used in the pattern for naming regions.
 | |pattern [value]|Set the pattern for naming regions. -player- will be replaced with the player-name and -time- will be replaced with date-pattern
 | |radius [number]|Set radius of Blocks around the player for default regions.
+| |min [number]|Set minimal height of a region, only by expand vert.
+| |max [number]|Set maximal height of a region, only by expand vert.
 
 ### Examples
 
